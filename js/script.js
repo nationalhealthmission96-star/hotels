@@ -3,9 +3,9 @@
 const SITE_CONFIG = {
   // Owner-provided contact number. Verify ownership and WhatsApp activation before launch.
   // WhatsApp must be international digits only (country code + number, without +).
-  whatsappNumber: "918532956393",
+  whatsappNumber: "919755422189",
   // Phone number in international format.
-  phoneNumber: "+918532956393",
+  phoneNumber: "+919755422189",
   // Add confirmed property details in index.html before enabling public location/SEO data.
 };
 /* ========== END: CONFIGURATION ========== */
