@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.shreecalcuttagujaratisamajs.site/sitemap.xml
+Sitemap: https://www.shreecalcuttagujaratisamajs.online/sitemap.xml
